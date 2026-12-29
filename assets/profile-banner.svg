@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">KRUPTAN — Build. Break. Improve.</title>
+  <desc id="desc">Dark technical banner with cyan neon accents, grid lines, and terminal-inspired typography.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b13"/><stop offset=".55" stop-color="#0b1422"/><stop offset="1" stop-color="#080d18"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#42d9ff" stop-opacity="0"/><stop offset=".5" stop-color="#42d9ff" stop-opacity=".8"/><stop offset="1" stop-color="#42d9ff" stop-opacity="0"/></linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#6aa4c8" stroke-opacity=".09"/></pattern>
+    <pattern id="scan" width="3" height="5" patternUnits="userSpaceOnUse"><path d="M0 4.5H3" stroke="#d8f7ff" stroke-opacity=".025"/></pattern>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/><rect width="1200" height="320" fill="url(#grid)"/><rect width="1200" height="320" fill="url(#scan)"/>
+  <path d="M760 -30L1120 330M880 -30L1240 330" stroke="#38c9f5" stroke-opacity=".09"/>
+  <path d="M0 252H1200" stroke="url(#glow)" stroke-width="1.5"/><path d="M875 0V320M1110 0V320" stroke="#45d7ff" stroke-opacity=".12"/>
+  <circle cx="1010" cy="148" r="104" fill="#0ba9d8" opacity=".055" filter="url(#softGlow)"/><circle cx="1010" cy="148" r="74" fill="none" stroke="#45d7ff" stroke-opacity=".22"/><circle cx="1010" cy="148" r="54" fill="none" stroke="#45d7ff" stroke-opacity=".15" stroke-dasharray="3 8"/><path d="M1010 58V238M920 148H1100" stroke="#45d7ff" stroke-opacity=".12"/>
+  <g fill="#58dcff" filter="url(#softGlow)"><circle cx="1010" cy="74" r="2.5"/><circle cx="1084" cy="148" r="2.5"/><circle cx="1010" cy="222" r="2.5"/><circle cx="936" cy="148" r="2.5"/></g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="82" y="86" fill="#5bdcff" font-size="13" letter-spacing="4">INDEPENDENT BUILDER / OPEN SOURCE</text>
+    <text x="78" y="169" fill="#e8f4fb" font-size="68" font-weight="700" letter-spacing="-3">KRUPTAN<tspan fill="#55dfff">_</tspan></text>
+    <text x="84" y="211" fill="#8da9bb" font-size="20" letter-spacing="3">BUILD. BREAK. IMPROVE.</text>
+    <text x="84" y="274" fill="#4f7187" font-size="11" letter-spacing="2">SECURITY AUTOMATION · DEVTOOLS · ENGINEERING</text>
+    <text x="1080" y="286" text-anchor="end" fill="#4e839a" font-size="10" letter-spacing="2">SYS // ONLINE</text>
+  </g>
+  <path d="M82 112H282" stroke="#52dfff" stroke-width="2" opacity=".8"/><path d="M82 119H170" stroke="#52dfff" opacity=".25"/>
+  <rect width="7" height="320" fill="#43d6ff" opacity=".75"/><rect x="7" width="2" height="320" fill="#43d6ff" opacity=".18"/>
+</svg>
